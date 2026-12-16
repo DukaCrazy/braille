@@ -1,5 +1,5 @@
 
-## 2026/12/16 - Version 0.4.1 
+## 2026/12/16 - Version 0.4.2 
 ### braillebasekorean Version 0.4.1
 - [BrailleBaseKorean]Bug fix in init methods caused by the output method being renamed in the new architecture.
 
