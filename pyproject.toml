@@ -4,25 +4,25 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "braille"
-version = "0.3.0"
+version = "0.4.1"
 description = "A complete and extensible Unicode Braille processing library. Multilanguage version"
 authors = [
     { name = "Nagao Yuji" }
 ]
 readme = "README.md"
 license = { text = "Apache-2.0" }
-requires-python = ">=3.6"
+requires-python = ">=3.10"
 
 dependencies = [
-    "braillebase>=0.3.0",
-    "braillebasearabic>=0.3.0",
-    "braillebaseenglish>=0.3.0",
-    "braillebasefrench>=0.3.0",
-    "braillebaseitalian>=0.3.0",
-    "braillebasejapanese>=0.3.0",
-    "braillebasekorean>=0.3.0",
-    "braillebaseportuguese>=0.3.0",
-    "braillebaseviet>=0.3.0"
+    "braillebase>=0.4.0",
+    "braillebasearabic>=0.4.0",
+    "braillebaseenglish>=0.4.0",
+    "braillebasefrench>=0.4.0",
+    "braillebaseitalian>=0.4.0",
+    "braillebasejapanese>=0.4.0",
+    "braillebasekorean>=0.4.1",
+    "braillebaseportuguese>=0.4.0",
+    "braillebaseviet>=0.4.1"
     
 ]
 
@@ -32,3 +32,4 @@ keywords = ["braille", "unicode", "accessibility", "API", "binary", "blind", "ed
 Homepage = "https://github.com/DukaCrazy/braille"
 Documentation = "https://github.com/DukaCrazy/braille"
 Source = "https://github.com/DukaCrazy/braille"
+
